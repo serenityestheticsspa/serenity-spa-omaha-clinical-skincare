@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalBusiness",
+      "@id": "https://serenityspasomaha.com/#organization",
+      "name": "Serenity Esthetics & Spa Omaha",
+      "url": "https://serenityspasomaha.com",
+      "logo": "https://serenityspasomaha.com/logo.png",
+      "email": "support@serenityesthetics.zendesk.com",
+      "description": "Premium medical spa in Omaha, NE specializing in advanced facials, AquaFacials, clinical microneedling skin renewal, acne treatments, and chemical peels.",
+      "paymentAccepted": "Cash, Credit Card",
+      "priceRange": "$$",
+      "knowsAbout": [
+        "Clinical Skincare",
+        "Advanced Facials",
+        "AquaFacials",
+        "Microneedling",
+        "Chemical Peels",
+        "Acne Treatment"
+      ],
+      "sameAs": [
+        "https://about.me/serenityestheticsspa",
+        "https://www.tiktok.com/@serenity.spa.omaha",
+        "https://youtube.com/@serenity_esthetics_spa",
+        "https://x.com/serenityomaha",
+        "https://www.pinterest.com/serenityestheticsspa/_pins/",
+        "https://serenity-esthetics-spa.blogspot.com/",
+        "https://www.quora.com/profile/Serenity-Esthetics-Spa",
+        "https://medium.com/@serenityestheticsspa259",
+        "https://serenityspa259.livejournal.com/",
+        "https://www.flickr.com/photos/204139759@N05/",
+        "https://vimeo.com/user254010571",
+        "https://www.dailymotion.com/Serenity_Esthetics_Spa"
+      ]
+    },
+    {
+      "@type": "MedicalBusiness",
+      "@id": "https://serenityspasomaha.com/#location-south-180th",
+      "parentOrganization": {
+        "@id": "https://serenityspasomaha.com/#organization"
+      },
+      "name": "Serenity Esthetics & Spa - South Omaha",
+      "telephone": "(531) 484-3499",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "6723 S 180th St",
+        "addressLocality": "Omaha",
+        "addressRegion": "NE",
+        "postalCode": "68135",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.1965",
+        "longitude": "-96.3951"
+      }
+    },
+    {
+      "@type": "MedicalBusiness",
+      "@id": "https://serenityspasomaha.com/#location-north-162nd",
+      "parentOrganization": {
+        "@id": "https://serenityspasomaha.com/#organization"
+      },
+      "name": "Serenity Esthetics & Spa - North Omaha",
+      "telephone": "(402) 769-3276",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3537 N 162nd Ct",
+        "addressLocality": "Omaha",
+        "addressRegion": "NE",
+        "postalCode": "68116",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "41.3191",
+        "longitude": "-96.3664"
+      }
+    }
+  ]
+}
